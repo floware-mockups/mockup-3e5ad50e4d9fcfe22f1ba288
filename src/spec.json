@@ -395,7 +395,7 @@
       ]
     }
   ],
-  "layout": "bacheca",
+  "layout": "cruscotto",
   "theme": {
     "palette": "petrolio",
     "fonts": "alta-leggibilita"
@@ -407,6 +407,14 @@
       "description": "Conteggi e percentuale di incasso ricalcolati dalle righe della pagina.",
       "role": "section",
       "pageId": "accertamenti-pagamenti",
+      "position": "top"
+    },
+    {
+      "name": "PannelloComplessivo",
+      "title": "Pannello di controllo complessivo",
+      "description": "Indicatori e sintesi aggiornati dai dati delle quattro pagine.",
+      "role": "section",
+      "pageId": "richieste",
       "position": "top"
     }
   ]
