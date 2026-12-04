@@ -208,7 +208,10 @@
         "Servizio",
         "Importo accertato",
         "Data accertamento",
-        "Stato pagamento"
+        "Stato pagamento",
+        "Fascia ISEE",
+        "Agevolazione ISEE",
+        "Importo stanziato"
       ],
       "rows": [
         [
@@ -216,56 +219,80 @@
           "Mensa",
           "€ 420,00",
           "12/06/2026",
-          "In attesa"
+          "In attesa",
+          "Fino a € 8.000",
+          "Sì",
+          "€ 420,00"
         ],
         [
           "RS-26042",
           "Trasporto",
           "€ 360,00",
           "13/06/2026",
-          "In attesa"
+          "In attesa",
+          "Da € 8.001 a € 18.000",
+          "Sì",
+          "€ 360,00"
         ],
         [
           "RS-26043",
           "Mensa",
           "€ 420,00",
           "14/06/2026",
-          "Avviso emesso"
+          "Avviso emesso",
+          "Oltre € 18.000",
+          "No",
+          "€ 420,00"
         ],
         [
           "RS-26044",
           "Trasporto",
           "€ 360,00",
           "15/06/2026",
-          "Avviso emesso"
+          "Avviso emesso",
+          "Fino a € 8.000",
+          "Sì",
+          "€ 360,00"
         ],
         [
           "RS-26045",
           "Mensa",
           "€ 420,00",
           "16/06/2026",
-          "Pagato"
+          "Pagato",
+          "Da € 8.001 a € 18.000",
+          "Sì",
+          "€ 420,00"
         ],
         [
           "RS-26046",
           "Trasporto",
           "€ 360,00",
           "17/06/2026",
-          "Pagato"
+          "Pagato",
+          "Oltre € 18.000",
+          "No",
+          "€ 360,00"
         ],
         [
           "RS-26047",
           "Mensa",
           "€ 420,00",
           "18/06/2026",
-          "Da sollecitare"
+          "Da sollecitare",
+          "Fino a € 8.000",
+          "Sì",
+          "€ 420,00"
         ],
         [
           "RS-26048",
           "Trasporto",
           "€ 360,00",
           "19/06/2026",
-          "Pagato"
+          "Pagato",
+          "ISEE non dichiarato",
+          "No",
+          "€ 360,00"
         ]
       ],
       "form": [
@@ -372,5 +399,15 @@
   "theme": {
     "palette": "petrolio",
     "fonts": "alta-leggibilita"
-  }
+  },
+  "custom": [
+    {
+      "name": "IndicatoriAccertamenti",
+      "title": "Indicatori aggiornati dai dati",
+      "description": "Conteggi e percentuale di incasso ricalcolati dalle righe della pagina.",
+      "role": "section",
+      "pageId": "accertamenti-pagamenti",
+      "position": "top"
+    }
+  ]
 }
