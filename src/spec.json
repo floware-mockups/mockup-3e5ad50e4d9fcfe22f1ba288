@@ -488,19 +488,19 @@
   },
   "custom": [
     {
-      "name": "IndicatoriAccertamenti",
-      "title": "Indicatori aggiornati dai dati",
-      "description": "Conteggi e percentuale di incasso ricalcolati dalle righe della pagina.",
-      "role": "section",
-      "pageId": "accertamenti-pagamenti",
-      "position": "top"
-    },
-    {
       "name": "PannelloComplessivo",
       "title": "Pannello di controllo complessivo",
       "description": "Indicatori e sintesi aggiornati dai dati delle quattro pagine.",
       "role": "section",
       "pageId": "richieste",
+      "position": "top"
+    },
+    {
+      "name": "IndicatoriAccertamenti",
+      "title": "Indicatori aggiornati dai dati",
+      "description": "Riepilogo dinamico degli accertamenti non pagati per servizio e indicatori di agevolazione e incasso.",
+      "role": "section",
+      "pageId": "accertamenti-pagamenti",
       "position": "top"
     }
   ]
